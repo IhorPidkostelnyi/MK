@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ESP8266 Weather Station</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <div>
+      <h1>ESP8266 Weather Station</h1>
+      <p>Temperature, humidity, pressure and air quality monitoring system</p>
+    </div>
+
+    <div class="status">
+      <span id="statusDot"></span>
+      <span id="statusText">Waiting for data</span>
+    </div>
+  </header>
+
+  <section class="cards">
+    <div class="card">
+      <p>Temperature</p>
+      <h2 id="temperature">-- °C</h2>
+    </div>
+
+    <div class="card">
+      <p>Humidity</p>
+      <h2 id="humidity">-- %</h2>
+      <span id="humidityStatus" class="badge">--</span>
+    </div>
+
+    <div class="card">
+      <p>Pressure</p>
+      <h2 id="pressure">-- hPa</h2>
+      <span id="pressureStatus" class="badge">--</span>
+    </div>
+
+    <div class="card">
+      <p>Air Quality Index</p>
+      <h2 id="aqi">--</h2>
+      <span id="aqiStatus" class="badge">--</span>
+    </div>
+
+    <div class="card">
+      <p>TVOC</p>
+      <h2 id="tvoc">-- ppb</h2>
+      <span id="tvocStatus" class="badge">--</span>
+    </div>
+
+    <div class="card">
+      <p>eCO2</p>
+      <h2 id="eco2">-- ppm</h2>
+      <span id="eco2Status" class="badge">--</span>
+    </div>
+
+    <div class="card">
+      <p>Weather Forecast</p>
+      <h2 id="forecast">--</h2>
+      <span class="badge normal">Based on pressure</span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Temperature</th>
+          <th>Humidity</th>
+          <th>Pressure</th>
+          <th>AQI</th>
+          <th>TVOC</th>
+          <th>eCO2</th>
+          <th>Forecast</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </section>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
